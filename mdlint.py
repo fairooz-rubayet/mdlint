@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""mdlint — a tiny Markdown linter for everyday documents.
+"""mdlint, a tiny Markdown linter for everyday documents.
 
 Rules: trailing whitespace, overlong lines, skipped heading levels,
 multiple top-level (#) headings, missing final newline, tab indentation
